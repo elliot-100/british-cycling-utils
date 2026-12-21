@@ -3,7 +3,7 @@
 ## About
 
 Python library package to manipulate data exported from British Cycling ('BC').
-Unofficial and not affiliated.  
+Unofficial and not affiliated.
 
 ## Installation
 
@@ -34,7 +34,7 @@ Each `ClubSubscription` is an instance of an
 [attrs](https://www.attrs.org/) class  with these fields:
 
 | Field                               | Type                    | Note                                                                      | Derived from CSV column | Corresponds to UI column                                               |
-|-------------------------------------|-------------------------|---------------------------------------------------------------------------|:------------------------|------------------------------------------------------------------------| 
+|-------------------------------------|-------------------------|---------------------------------------------------------------------------|:------------------------|------------------------------------------------------------------------|
 | `british_cycling_membership_number` | `int`                   | This is a really a BC profile/login id, not limited to current BC members | `membership_number`     | `British Cycling Member`, but this is blank if not a current BC member |
 | `first_name`                        | `str \| None`           |                                                                           | Same name               | `Forename`                                                             |
 | `last_name`                         | `str \| None`           |                                                                           | Same name               | `Surname`                                                              |
@@ -42,7 +42,7 @@ Each `ClubSubscription` is an instance of an
 | `telephone`                         | `str \| None`           |                                                                           | `telephone_day`         | `Telephone`                                                            |
 | `dob`                               | `datetime.date \| None` |                                                                           | Same name               | `Dob`                                                                  |
 | `emergency_contact_name`            | `str \| None`           |                                                                           | Same name               | None: only appears in person's detail view                             |
-| `emergency_contact_number`          | `str \| None`           |                                                                           | Same name               | None: only appears in person's detail view                             | 
+| `emergency_contact_number`          | `str \| None`           |                                                                           | Same name               | None: only appears in person's detail view                             |
 | `primary_club`                      | `str \| None`           |                                                                           | Same name               | `Primary Club`                                                         |
 | `club_membership_expiry`            | `datetime.date \| None` |                                                                           | `end_dt`                | `Club Membership Expiry`                                               |
 | `british_cycling_membership_type`   | `str \| None`           |                                                                           | `membership_type`       | `British Cycling Member Type`                                          |
